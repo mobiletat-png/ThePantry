@@ -14,8 +14,10 @@ window.barcodeScanner = {
 
         try {
             // Get all available cameras
-            availableCameras = await Html5Qrcode.getCameras();
+const stream = await navigator.mediaDevices.getUserMedia({ video: true });
+stream.getTracks().forEach(track => track.stop());
 
+availableCameras = await Html5Qrcode.getCameras();
             if (!availableCameras || availableCameras.length === 0) {
                 throw new Error("No cameras found");
             }
