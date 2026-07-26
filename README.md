@@ -8,6 +8,7 @@ A completely vibe coded/AI slopped Blazor Server application for managing your h
 - **UPC Scanning**: Scan UPCs from your phone (with a satisfying ding) and integrate with OpenFoodFacts to automatically fetch product details.
 - **Shopping List**: Automatically track low-stock items and mark them as purchased.
 - **Scan Monitor**: Background processing of scanned items.
+- **camera selector**:select fornt or back camera
 - **Dashboard**: Quick overview of your pantry status.
 - **Combine Products**: Buying different brands of the same product? Combine them under a single name with multiple SKUs.
 
