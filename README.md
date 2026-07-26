@@ -28,7 +28,7 @@ You can run the application using Docker Compose. An example configuration is pr
 
 1. Clone the repository from your target docker folder:
    ```bash
-   git clone https://github.com/tjacoby2006/ThePantry ThePantry
+   git clone https://github.com/mobiletat-png/ThePantry ThePantry
    ```
 2. Copy the example compose and env files and adjust as needed:
    ```bash
